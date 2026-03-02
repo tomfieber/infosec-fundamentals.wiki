@@ -1,4 +1,4 @@
 This is a test page. 
 
-[Home](/Home.md)
+[Home](https://github.com/tomfieber/infosec-fundamentals/wiki)
 
